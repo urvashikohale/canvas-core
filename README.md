@@ -77,6 +77,4 @@ npm run build:demo
 npx vercel --prod
 ```
 
-## License
 
-MIT
