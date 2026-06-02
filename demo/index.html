@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>canvas-core — WebGL Infinite Canvas Engine</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logo">canvas-core</div>
+    <div class="header-right">
+      <span class="badge">WebGL</span>
+      <a href="https://github.com/urvashikohale/canvas-core" class="github-link" target="_blank" rel="noopener">GitHub ↗</a>
+      <code class="install">npm install canvas-core</code>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <button id="tool-select" class="tool active" title="Select (V)">↖</button>
+    <button id="tool-rect" class="tool" title="Rectangle (R)">▭</button>
+    <button id="tool-ellipse" class="tool" title="Ellipse (E)">◯</button>
+    <div class="separator"></div>
+    <button id="btn-undo" title="Undo (⌘Z)">↩</button>
+    <button id="btn-redo" title="Redo (⌘⇧Z)">↪</button>
+    <div class="separator"></div>
+    <button id="btn-fit" title="Zoom to fit">⊡</button>
+    <button id="btn-stress" title="Add 1000 shapes">+1000</button>
+    <button id="btn-stress-5k" title="Add 5000 shapes">+5000</button>
+    <div class="separator"></div>
+    <label class="toggle-label">
+      <input type="checkbox" id="toggle-renderer" checked>
+      WebGL
+    </label>
+    <button id="btn-export">Export JSON</button>
+  </div>
+
+  <div id="canvas-container"></div>
+
+  <div class="stats">
+    <span id="stat-fps">60 fps</span>
+    <span id="stat-nodes">0 nodes</span>
+    <span id="stat-zoom">100%</span>
+    <span id="stat-renderer">WebGL</span>
+  </div>
+
+  <div class="hints">
+    Scroll to zoom · Space+drag or middle-click to pan ·
+    Click to select · Shift+click multi-select ·
+    Drag empty space to rubber-band · Delete to remove · ⌘Z undo
+  </div>
+
+  <script type="module" src="demo.ts"></script>
+</body>
+</html>
